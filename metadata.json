@@ -1,0 +1,6 @@
+{
+  "name": "حياة اليوتيوبر — محاكي استوديو 3D",
+  "description": "لعبة محاكاة ثلاثية الأبعاد لبناء استوديو اليوتيوبر وترقية قطع الكمبيوتر وإنتاج الفيديوهات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
